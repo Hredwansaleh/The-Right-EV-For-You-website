@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Right EV For You</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">The Right EV For You</div>
+      <ul class="nav-links">
+        <li><a href="#problem">The Problem</a></li>
+        <li><a href="#quality">Quality</a></li>
+        <li><a href="#engineering">Engineering</a></li>
+        <li><a href="#why-tesla">Why Tesla</a></li>
+        <li><a href="#savings">Savings</a></li>
+        <li><a href="#cta" class="nav-cta">Get Started</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img src="images/hero-tesla.jpg" alt="Tesla vehicles on city street" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">2026 EV Buyer's Guide &mdash; Qatar &amp; UAE</p>
+      <h1>The Right EV<br /><span class="red">For You.</span></h1>
+      <p class="hero-sub">Not all electric vehicles are equal. Data, engineering, and real-world evidence tell a clear story. Here's what every buyer needs to know before choosing an EV.</p>
+      <a href="#problem" class="btn-primary">See the Evidence</a>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 1 — THE PROBLEM WITH CHINESE EVS -->
+  <section id="problem" class="section dark">
+    <div class="container">
+      <div class="section-label">01 &mdash; The Market Reality</div>
+      <h2>The Chinese EV Boom<br />Is <span class="red">Reversing.</span></h2>
+      <p class="section-intro">Q1 2026 data from China's own market — the world's largest EV market — reveals a striking collapse in BYD's dominance. The brand that dominated headlines is now losing its own home ground.</p>
+
+      <div class="stat-grid">
+        <div class="stat-card stat-bad">
+          <div class="stat-brand">BYD</div>
+          <div class="stat-number">−30.7%</div>
+          <div class="stat-label">Year-over-Year wholesale sales decline</div>
+          <div class="stat-detail">206,000 units &darr;</div>
+        </div>
+        <div class="stat-card stat-bad">
+          <div class="stat-brand">BYD Retail</div>
+          <div class="stat-number">−53%</div>
+          <div class="stat-label">Retail sales plunge year-over-year</div>
+          <div class="stat-detail">Down to 94,000 units</div>
+        </div>
+        <div class="stat-card stat-good">
+          <div class="stat-brand">Geely</div>
+          <div class="stat-number">+1.3%</div>
+          <div class="stat-label">Now China's #1 Passenger Vehicle Group</div>
+          <div class="stat-detail">270,000 units &uarr;</div>
+        </div>
+      </div>
+
+      <div class="insight-box">
+        <div class="insight-icon">&#9888;</div>
+        <div>
+          <strong>Key Insight:</strong> BYD's retail sales plummeted 53% YoY as Geely's high-quality, multi-brand ecosystem successfully absorbed the premium buyer. This is not a temporary dip — it is a structural shift away from low-cost volume toward quality-driven value.
+        </div>
+      </div>
+
+      <!-- BEV Rankings Table -->
+      <h3 class="sub-heading">Top BEVs in China &mdash; Q1 2026</h3>
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Model</th>
+              <th>Units Sold</th>
+              <th>YoY Change</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="row-tesla">
+              <td><span class="rank-badge gold">#1</span></td>
+              <td><strong>Tesla Model Y</strong></td>
+              <td>113,425</td>
+              <td class="positive">#1 vehicle across ALL fuel types</td>
+            </tr>
+            <tr class="row-byd">
+              <td><span class="rank-badge">#2</span></td>
+              <td>BYD Qin PLUS</td>
+              <td>102,642</td>
+              <td class="negative">&#9660; −37.0% YoY</td>
+            </tr>
+            <tr class="row-tesla">
+              <td><span class="rank-badge gold">#3</span></td>
+              <td><strong>Tesla Model 3</strong></td>
+              <td>77,222</td>
+              <td class="positive">Steady growth</td>
+            </tr>
+            <tr class="row-byd">
+              <td><span class="rank-badge">#4</span></td>
+              <td>BYD Seagull</td>
+              <td>70,971</td>
+              <td class="negative">&#9660; −39.8% YoY</td>
+            </tr>
+            <tr class="row-byd">
+              <td><span class="rank-badge">#5</span></td>
+              <td>BYD Song Pro</td>
+              <td>61,990</td>
+              <td class="negative">&#9660; −17.2% YoY</td>
+            </tr>
+            <tr class="row-byd">
+              <td><span class="rank-badge">#6</span></td>
+              <td>BYD Song PLUS</td>
+              <td>49,697</td>
+              <td class="negative">&#9660; −67.5% YoY</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-insight">Tesla captures the premium, high-margin consumer with just <strong>two core models</strong>. BYD deploys <strong>35+ models</strong> suffering from severe internal cannibalization, driving double-digit YoY sales declines.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 2 — QUALITY -->
+  <section id="quality" class="section light">
+    <div class="container">
+      <div class="section-label">02 &mdash; Third-Party Validation</div>
+      <h2>Quality Isn't Opinion.<br />It's <span class="red">Data.</span></h2>
+      <p class="section-intro">J.D. Power's NEV Quality Ranking is the most respected independent automotive quality study in the industry. The results for 2026 are unambiguous.</p>
+
+      <div class="quality-comparison">
+        <div class="quality-card quality-winner">
+          <div class="quality-logo-label">TESLA</div>
+          <div class="quality-rank">#3</div>
+          <div class="quality-rank-label">J.D. Power NEV Quality Ranking</div>
+          <div class="quality-pp100">146 problems per 100 vehicles</div>
+          <div class="quality-badge winner-badge">Top 3 in Industry</div>
+          <div class="quality-vs-avg">Industry average: Rank #19</div>
+        </div>
+        <div class="quality-divider">
+          <div class="vs-label">VS</div>
+        </div>
+        <div class="quality-card quality-loser">
+          <div class="quality-logo-label">BYD</div>
+          <div class="quality-rank red">#21</div>
+          <div class="quality-rank-label">J.D. Power NEV Quality Ranking</div>
+          <div class="quality-pp100">234 problems per 100 vehicles</div>
+          <div class="quality-badge loser-badge">Below Industry Average</div>
+          <div class="quality-vs-avg">Industry average: Rank #19</div>
+        </div>
+      </div>
+
+      <div class="problems-bar-section">
+        <h3 class="sub-heading">Problems Per 100 Vehicles</h3>
+        <div class="bar-chart">
+          <div class="bar-row">
+            <div class="bar-label-left">#1 Alto</div>
+            <div class="bar-track">
+              <div class="bar-fill bar-best" style="width: 52.6%"><span>123</span></div>
+            </div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label-left tesla-label">#3 Tesla</div>
+            <div class="bar-track">
+              <div class="bar-fill bar-tesla" style="width: 62.4%"><span>146</span></div>
+            </div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label-left avg-label">#19 Industry Avg</div>
+            <div class="bar-track">
+              <div class="bar-fill bar-avg" style="width: 91.9%"><span>215</span></div>
+            </div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label-left byd-label">#21 BYD</div>
+            <div class="bar-track">
+              <div class="bar-fill bar-byd" style="width: 100%"><span>234</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="bar-caption">Lower is better. BYD produces <strong>60% more defects per vehicle than Tesla</strong> and ranks below the industry average in every category.</p>
+      </div>
+
+      <!-- Patent Paradox -->
+      <div class="patent-section">
+        <h3 class="sub-heading">The Patent Paradox: Volume vs. Strategy</h3>
+        <div class="patent-grid">
+          <div class="patent-card patent-byd">
+            <div class="patent-brand">BYD</div>
+            <div class="patent-count">1,100+</div>
+            <div class="patent-type">LFP Chemistry Patents</div>
+            <div class="patent-desc">Incremental hardware cost reductions. More volume, less impact.</div>
+          </div>
+          <div class="patent-card patent-tesla">
+            <div class="patent-brand">TESLA</div>
+            <div class="patent-count">97+</div>
+            <div class="patent-type">Strategic Patents</div>
+            <div class="patent-desc">AI integration. Giga-casting. High-efficiency motors. Each one shifts the industry.</div>
+          </div>
+        </div>
+        <div class="insight-box dark-insight">
+          <div class="insight-icon">&#128161;</div>
+          <div><strong>Key Insight:</strong> Volume of patents is not strategic relevance. Tesla's smaller portfolio drives fundamental industry shifts. BYD's larger portfolio drives incremental cost work. Quality of innovation beats quantity every time.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3 — ENGINEERING REALITY -->
+  <section id="engineering" class="section dark">
+    <div class="container">
+      <div class="section-label">03 &mdash; Engineering Reality</div>
+      <h2>What BYD Doesn't<br />Want You to <span class="red">Know.</span></h2>
+      <p class="section-intro">Technical limitations hidden in fine print, buried in owner's manuals, and dismissed in marketing materials. We surface the facts.</p>
+
+      <!-- Thermal Issue -->
+      <div class="engineering-block">
+        <div class="engineering-header">
+          <span class="engineering-number">&#9312;</span>
+          <h3>The Thermal Vulnerability</h3>
+        </div>
+        <div class="thermal-grid">
+          <div class="thermal-card thermal-byd">
+            <div class="thermal-brand">BYD — AC Refrigerant Loop</div>
+            <div class="thermal-status bad-status">&#10007; Inferior System</div>
+            <ul class="thermal-list">
+              <li>AC refrigerant loop on the top plate only</li>
+              <li>Severe overheating during DC fast-charging on road trips</li>
+              <li>Extreme charging throttles on long-distance journeys</li>
+              <li>Manual recommends <strong>turning A/C OFF while charging</strong></li>
+            </ul>
+          </div>
+          <div class="thermal-card thermal-tesla">
+            <div class="thermal-brand">Tesla — Liquid-Cooled Channels</div>
+            <div class="thermal-status good-status">&#10003; Superior System</div>
+            <ul class="thermal-list">
+              <li>Comprehensive liquid-cooled channels throughout</li>
+              <li>Seamlessly handles high-load operations</li>
+              <li>No throttling during fast charging</li>
+              <li>Full A/C operation during charging at all times</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Manual Quote -->
+      <div class="engineering-block">
+        <div class="engineering-header">
+          <span class="engineering-number">&#9313;</span>
+          <h3>Straight from BYD's Own Manual</h3>
+        </div>
+        <div class="manual-quote-card">
+          <div class="manual-header">
+            <span class="manual-icon">&#128196;</span>
+            BYD Owner's Manual &mdash; Pages 83 &amp; 84
+          </div>
+          <div class="manual-body">
+            <blockquote>
+              "To ensure the charging power, it is recommended to <strong>turn off the A/C.</strong>"
+            </blockquote>
+            <blockquote>
+              "It is recommended that <strong>no one stay in the vehicle</strong> during charging."
+            </blockquote>
+            <blockquote>
+              "The use of A/C may worsen battery temperature control system performance in DC charging at high temperatures, resulting in lower charging performance and <strong>longer charging time.</strong>"
+            </blockquote>
+          </div>
+          <div class="manual-footer">
+            Verbatim quotes. Source: BYD Owner's Manual, Pages 83 &amp; 84
+          </div>
+        </div>
+        <p class="engineering-note">In Qatar and UAE, where summer temperatures regularly exceed 45°C, being unable to run air conditioning while charging is not a minor inconvenience — it is a fundamental design failure.</p>
+      </div>
+
+      <!-- Service Intervals -->
+      <div class="engineering-block">
+        <div class="engineering-header">
+          <span class="engineering-number">&#9314;</span>
+          <h3>Service Intervals: The Hidden Tax</h3>
+        </div>
+        <div class="service-grid">
+          <div class="service-card service-byd">
+            <div class="service-brand">BYD</div>
+            <div class="service-detail">
+              <div class="service-item">
+                <span class="service-region">Qatar</span>
+                <span class="service-interval bad-interval">Every 10,000 km</span>
+              </div>
+              <div class="service-item">
+                <span class="service-region">UAE</span>
+                <span class="service-interval bad-interval">Every 20,000 km</span>
+              </div>
+            </div>
+            <div class="service-result bad-result">Frequent dealer visits. Time. Cost. Inconvenience.</div>
+          </div>
+          <div class="service-card service-tesla">
+            <div class="service-brand">Tesla</div>
+            <div class="service-quote">"The best service is no service."</div>
+            <div class="service-quote-attr">&mdash; Tesla Design Philosophy</div>
+            <div class="service-result good-result">Architected to require no scheduled service. Fewer moving parts. Fewer failures. More uptime.</div>
+          </div>
+        </div>
+        <div class="insight-box">
+          <div class="insight-icon">&#9888;</div>
+          <div>BYD requires <strong>twice the dealer visits at half the distance</strong> compared to a vehicle architected to require none. Over a 3-year fleet ownership period, this translates to significant lost productivity and increased operational cost.</div>
+        </div>
+      </div>
+
+      <!-- Architecture Gap -->
+      <div class="engineering-block">
+        <div class="engineering-header">
+          <span class="engineering-number">&#9315;</span>
+          <h3>The Architecture Gap: Who Controls the Brain?</h3>
+        </div>
+        <div class="arch-grid">
+          <div class="arch-card arch-byd">
+            <div class="arch-brand">BYD — Modular Dependency</div>
+            <div class="arch-items">
+              <div class="arch-item">
+                <span class="arch-icon bad-icon">&#10007;</span>
+                <div>
+                  <strong>Follower Status:</strong> Lacks in-house capability for advanced autonomous silicon
+                </div>
+              </div>
+              <div class="arch-item">
+                <span class="arch-icon bad-icon">&#10007;</span>
+                <div>
+                  <strong>The Tech Tax:</strong> Highly dependent on third-party AI companies (Nvidia, Huawei, Horizon Robotics) for Level 4 autonomous capabilities
+                </div>
+              </div>
+              <div class="arch-item">
+                <span class="arch-icon bad-icon">&#10007;</span>
+                <div>
+                  <strong>Result:</strong> Eroded margins, higher latency, and disjointed software-hardware optimization
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="arch-card arch-tesla">
+            <div class="arch-brand">Tesla — Vertical Integration</div>
+            <div class="arch-items">
+              <div class="arch-item">
+                <span class="arch-icon good-icon">&#10003;</span>
+                <div>
+                  <strong>Sovereign Control:</strong> In-house silicon specifically designed for end-to-end neural networks
+                </div>
+              </div>
+              <div class="arch-item">
+                <span class="arch-icon good-icon">&#10003;</span>
+                <div>
+                  <strong>AI4 (Hardware 5):</strong> Lean, vision-only data processing stripped of general-purpose bloat
+                </div>
+              </div>
+              <div class="arch-item">
+                <span class="arch-icon good-icon">&#10003;</span>
+                <div>
+                  <strong>Result:</strong> Maximum computational efficiency and seamless software-defined vehicle operations
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4 — WHY TESLA -->
+  <section id="why-tesla" class="section light">
+    <div class="container">
+      <div class="section-label">04 &mdash; The Case for Tesla</div>
+      <h2>Why Tesla Is the<br /><span class="red">Right Choice.</span></h2>
+      <p class="section-intro">Five pillars of evidence. From ownership costs to resale value, the data consistently points in one direction.</p>
+
+      <div class="pillar-grid">
+        <div class="pillar-card">
+          <div class="pillar-icon">&#128176;</div>
+          <h4>Lowest Ownership Costs</h4>
+          <p>Operational and maintenance expenses for Tesla are the lowest in the automotive industry. No oil changes, no spark plugs, no timing belts — ever.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">&#128200;</div>
+          <h4>Superior Resale Value</h4>
+          <p>Model Y was the global bestseller in 2023, 2024, and 2025 combined. Model 3 ranks in the top 10 globally. Strong demand equals strong resale.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">&#127919;</div>
+          <h4>Direct Sales Model</h4>
+          <p>Eliminates dealer markups on vehicles, parts, and service — delivering unmatched value directly to the customer with full price transparency.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">&#128100;</div>
+          <h4>Exceptional Retention</h4>
+          <p>87% customer retention rate vs. the industry average of 50–60%. Tesla owners don't just stay — they advocate. That retention rate reflects genuine product satisfaction.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">&#128268;</div>
+          <h4>Fleet Management Platform</h4>
+          <p>Tesla offers an online fleet management platform plus third-party integrations — giving fleet operators complete visibility, control, and efficiency tools.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">&#9889;</div>
+          <h4>Free Charging Network</h4>
+          <p>Qatar's Tarsheed public charging network eliminates fuel costs entirely. At a Kahramaa tariff of 0.13 QAR/kWh, charging costs are a fraction of traditional fuel.</p>
+        </div>
+      </div>
+
+      <!-- Space Comparison -->
+      <h3 class="sub-heading" style="margin-top: 4rem;">More Space. Smarter Design.</h3>
+      <p class="section-intro">By eliminating the ICE engine and transmission tunnel, Tesla's skateboard architecture unlocks unprecedented cabin volume within a streamlined exterior footprint.</p>
+
+      <div class="comparison-tabs">
+        <button class="tab-btn active" data-tab="sedan">Sedan: Model 3 vs BMW 3 Series</button>
+        <button class="tab-btn" data-tab="suv">SUV: Model Y vs BMW X5</button>
+      </div>
+
+      <div class="tab-content" id="tab-sedan">
+        <div class="specs-comparison">
+          <div class="specs-card specs-competitor">
+            <div class="specs-brand">BMW 3 Series 2026</div>
+            <div class="spec-row"><span class="spec-name">Exterior Length</span><span class="spec-val">4,713mm</span></div>
+            <div class="spec-row"><span class="spec-name">Front Headroom</span><span class="spec-val">983mm</span></div>
+            <div class="spec-row"><span class="spec-name">Rear Headroom</span><span class="spec-val">973mm</span></div>
+            <div class="spec-row"><span class="spec-name">Combined Legroom</span><span class="spec-val">1,960mm</span></div>
+            <div class="spec-row"><span class="spec-name">Cargo Volume</span><span class="spec-val">480L</span></div>
+          </div>
+          <div class="specs-card specs-tesla">
+            <div class="specs-brand">Tesla Model 3 2026</div>
+            <div class="spec-row"><span class="spec-name">Exterior Length</span><span class="spec-val spec-win">4,720mm &#10003;</span></div>
+            <div class="spec-row"><span class="spec-name">Front Headroom</span><span class="spec-val spec-win">1,023mm &#10003;</span></div>
+            <div class="spec-row"><span class="spec-name">Rear Headroom</span><span class="spec-val spec-win">977mm &#10003;</span></div>
+            <div class="spec-row"><span class="spec-name">Combined Legroom</span><span class="spec-val spec-win">1,978mm &#10003;</span></div>
+            <div class="spec-row"><span class="spec-name">Cargo Volume</span><span class="spec-val spec-win">682L &#10003;</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content hidden" id="tab-suv">
+        <div class="specs-comparison">
+          <div class="specs-card specs-competitor">
+            <div class="specs-brand">BMW X5 2026</div>
+            <div class="spec-row"><span class="spec-name">Exterior Length</span><span class="spec-val">4,935mm</span></div>
+            <div class="spec-row"><span class="spec-name">Front Headroom</span><span class="spec-val">1,051mm</span></div>
+            <div class="spec-row"><span class="spec-name">Rear Headroom</span><span class="spec-val">983mm</span></div>
+            <div class="spec-row"><span class="spec-name">Combined Legroom</span><span class="spec-val">1,960mm</span></div>
+            <div class="spec-row"><span class="spec-name">Cargo Volume</span><span class="spec-val">2,047L</span></div>
+          </div>
+          <div class="specs-card specs-tesla">
+            <div class="specs-brand">Tesla Model Y 2026</div>
+            <div class="spec-row"><span class="spec-name">Exterior Length</span><span class="spec-val">4,790mm</span></div>
+            <div class="spec-row"><span class="spec-name">Front Headroom</span><span class="spec-val spec-win">1,041mm &#10003;</span></div>
+            <div class="spec-row"><span class="spec-name">Rear Headroom</span><span class="spec-val spec-win">1,001mm &#10003;</span></div>
+            <div class="spec-row"><span class="spec-name">Combined Legroom</span><span class="spec-val spec-win">2,090mm &#10003;</span></div>
+            <div class="spec-row"><span class="spec-name">Cargo Volume</span><span class="spec-val spec-win">2,152L &#10003;</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5 — SAVINGS -->
+  <section id="savings" class="section dark">
+    <div class="container">
+      <div class="section-label">05 &mdash; The Financial Case</div>
+      <h2>Your Savings<br /><span class="red">Pay for the Car.</span></h2>
+      <p class="section-intro">The operational savings generated by a Tesla effectively cover its monthly financing cost. This is not a marketing claim — it is a mathematical reality.</p>
+
+      <div class="savings-flow">
+        <div class="savings-card savings-fuel">
+          <div class="savings-icon">&#9981;</div>
+          <div class="savings-amount">~1,800 QAR</div>
+          <div class="savings-title">Fuel Savings / Month</div>
+          <div class="savings-detail">Traditional luxury vehicle based on ~450 km/day fleet mileage, Premium 91 at 2.00 QAR/Liter. Qatar's free Tarsheed public charging network eliminates fuel costs entirely. Kahramaa tariff: 0.13 QAR/kWh.</div>
+        </div>
+        <div class="savings-plus">+</div>
+        <div class="savings-card savings-maintenance">
+          <div class="savings-icon">&#128295;</div>
+          <div class="savings-amount">~800 QAR</div>
+          <div class="savings-title">Maintenance Savings / Month</div>
+          <div class="savings-detail">
+            <strong>Eliminated forever:</strong> Oil changes &middot; Spark plugs &middot; Fuel filters &middot; Timing belts &middot; Transmission fluids &middot; Emission checks
+            <br/><br/>
+            <strong>All that remains:</strong> Tire rotations &middot; Brake fluid (every 2 years) &middot; AC desiccant (every 4–6 years)
+          </div>
+        </div>
+        <div class="savings-equals">=</div>
+        <div class="savings-card savings-total">
+          <div class="savings-icon">&#128184;</div>
+          <div class="savings-amount total-amount">~2,600 QAR</div>
+          <div class="savings-title">Total Monthly Savings</div>
+          <div class="savings-detail">
+            <strong>Estimated monthly payment: QAR 2,623</strong>
+            <br/><br/>
+            Based on a 48-month term with QAR 30,000 down payment. The operational savings from switching to Tesla effectively cover the entire monthly financing cost.
+          </div>
+        </div>
+      </div>
+
+      <div class="equation-banner">
+        <div class="eq-part">
+          <div class="eq-label">Total Monthly Savings</div>
+          <div class="eq-value red">~2,600 QAR</div>
+        </div>
+        <div class="eq-symbol">=</div>
+        <div class="eq-part">
+          <div class="eq-label">Monthly Payment</div>
+          <div class="eq-value">QAR 2,623</div>
+        </div>
+      </div>
+
+      <p class="equation-note">The car pays for itself. Every month. This is the ultimate proposition: switching to Tesla isn't a purchase — it's a financial restructuring.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 6 — CTA -->
+  <section id="cta" class="section cta-section">
+    <div class="cta-bg">
+      <img src="images/model-y.jpg" alt="Tesla Model Y" />
+      <div class="cta-overlay"></div>
+    </div>
+    <div class="container cta-content">
+      <div class="section-label light-label">The Decision</div>
+      <h2 class="cta-heading">Make the<br /><span class="red">Right Choice.</span></h2>
+      <p class="cta-sub">The data is clear. The quality rankings are definitive. The financial case is compelling. The engineering speaks for itself.<br /><br />Don't let marketing override math.</p>
+      <div class="cta-buttons">
+        <a href="https://www.tesla.com/en_QA" target="_blank" rel="noopener" class="btn-primary btn-large">Explore Tesla Qatar</a>
+        <a href="https://www.tesla.com/en_AE" target="_blank" rel="noopener" class="btn-secondary btn-large">Explore Tesla UAE</a>
+      </div>
+      <div class="cta-sources">
+        <p>Sources: J.D. Power NEV Quality Study 2026 &middot; GlobalChinaEV Q1 2026 &middot; BYD Owner's Manual pp. 83–84 &middot; Tesla Fleet Solutions 2026 &middot; CarExpert 2026 &middot; CleanTechnica 2024</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">The Right EV For You</div>
+      <div class="footer-links">
+        <a href="#problem">Market Reality</a>
+        <a href="#quality">Quality Data</a>
+        <a href="#engineering">Engineering</a>
+        <a href="#why-tesla">Why Tesla</a>
+        <a href="#savings">Financial Case</a>
+      </div>
+      <div class="footer-note">Data sourced from public reports, J.D. Power studies, manufacturer manuals, and market analysis. &copy; 2026</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
